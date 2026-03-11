@@ -1,0 +1,32 @@
+[
+  {
+    "method": "POST",
+    "uri": "/webhook",
+    "status": 200,
+    "body": "POST /webhook HTTP/1.1\r\nHost: lineal-beryl-sugarlike.ngrok-free.dev\r\nUser-Agent: facebookexternalua\r\nContent-Length: 500\r\nAccept: */*\r\nAccept-Encoding: deflate, gzip\r\nContent-Type: application/json\r\nX-Forwarded-For: 2a03:2880:21ff:10::\r\nX-Forwarded-Host: lineal-beryl-sugarlike.ngrok-free.dev\r\nX-Forwarded-Proto: https\r\nX-Hub-Signature: sha1=8bcb0b84da58ce1f9cdd235682f4c3147bb61389\r\nX-Hub-Signature-256: sha256=ecebaa19fe30b5d14b60a74366b15c18e22e98ab0211afab20754b37d085a447\r\n\r\n{\"object\":\"whatsapp_business_account\",\"entry\":[{\"id\":\"2405645116569686\",\"changes\":[{\"value\":{\"messaging_product\":\"whatsapp\",\"metadata\":{\"display_phone_number\":\"15551875095\",\"phone_number_id\":\"1058049924058566\"},\"statuses\":[{\"id\":\"wamid.HBgNNTIxMjIyMzc2MTg1NBUCABEYEjA4OTMxQzFFM0FCODkyNDYyRQA=\",\"status\":\"delivered\",\"timestamp\":\"1773178122\",\"recipient_id\":\"5212223761854\",\"pricing\":{\"billable\":false,\"pricing_model\":\"PMP\",\"category\":\"utility\",\"type\":\"free_customer_service\"}}]},\"field\":\"messages\"}]}]}"
+  },
+  {
+    "method": "POST",
+    "uri": "/webhook",
+    "status": 200,
+    "body": "POST /webhook HTTP/1.1\r\nHost: lineal-beryl-sugarlike.ngrok-free.dev\r\nUser-Agent: facebookexternalua\r\nContent-Length: 495\r\nAccept: */*\r\nAccept-Encoding: deflate, gzip\r\nContent-Type: application/json\r\nX-Forwarded-For: 2a03:2880:22ff:73::\r\nX-Forwarded-Host: lineal-beryl-sugarlike.ngrok-free.dev\r\nX-Forwarded-Proto: https\r\nX-Hub-Signature: sha1=51a678e4164df79ffd258f7fc6f23b8c884c4898\r\nX-Hub-Signature-256: sha256=85d57c24c37d061c27bba829057a34000a4d35675d1c2867c8f5dc69b7894d65\r\n\r\n{\"object\":\"whatsapp_business_account\",\"entry\":[{\"id\":\"2405645116569686\",\"changes\":[{\"value\":{\"messaging_product\":\"whatsapp\",\"metadata\":{\"display_phone_number\":\"15551875095\",\"phone_number_id\":\"1058049924058566\"},\"statuses\":[{\"id\":\"wamid.HBgNNTIxMjIyMzc2MTg1NBUCABEYEjA4OTMxQzFFM0FCODkyNDYyRQA=\",\"status\":\"sent\",\"timestamp\":\"1773178116\",\"recipient_id\":\"5212223761854\",\"pricing\":{\"billable\":false,\"pricing_model\":\"PMP\",\"category\":\"utility\",\"type\":\"free_customer_service\"}}]},\"field\":\"messages\"}]}]}"
+  },
+  {
+    "method": "POST",
+    "uri": "/webhook",
+    "status": 200,
+    "body": "POST /webhook HTTP/1.1\r\nHost: lineal-beryl-sugarlike.ngrok-free.dev\r\nUser-Agent: facebookexternalua\r\nContent-Length: 512\r\nAccept: */*\r\nAccept-Encoding: deflate, gzip\r\nContent-Type: application/json\r\nX-Forwarded-For: 2a03:2880:22ff:5::\r\nX-Forwarded-Host: lineal-beryl-sugarlike.ngrok-free.dev\r\nX-Forwarded-Proto: https\r\nX-Hub-Signature: sha1=5ab2f6650c9b96d9d86643ae297b821fa0850acf\r\nX-Hub-Signature-256: sha256=e136d92e38a2ac1a098a4088efeff5835dc0acf480477447664af1a2582212d1\r\n\r\n{\"object\":\"whatsapp_business_account\",\"entry\":[{\"id\":\"2405645116569686\",\"changes\":[{\"value\":{\"messaging_product\":\"whatsapp\",\"metadata\":{\"display_phone_number\":\"15551875095\",\"phone_number_id\":\"1058049924058566\"},\"contacts\":[{\"profile\":{\"name\":\"Carlos Cortes\"},\"wa_id\":\"5212223761854\"}],\"messages\":[{\"from\":\"5212223761854\",\"id\":\"wamid.HBgNNTIxMjIyMzc2MTg1NBUCABIYFDNBNTg5N0YwQ0Y4OEQyMTA4MzJGAA==\",\"timestamp\":\"1773177276\",\"text\":{\"body\":\"Hola tienes clavo centro medular?\"},\"type\":\"text\"}]},\"field\":\"messages\"}]}]}"
+  },
+  {
+    "method": "POST",
+    "uri": "/webhook",
+    "status": 200,
+    "body": "POST /webhook HTTP/1.1\r\nHost: lineal-beryl-sugarlike.ngrok-free.dev\r\nUser-Agent: facebookexternalua\r\nContent-Length: 500\r\nAccept: */*\r\nAccept-Encoding: deflate, gzip\r\nContent-Type: application/json\r\nX-Forwarded-For: 2a03:2880:22ff:6::\r\nX-Forwarded-Host: lineal-beryl-sugarlike.ngrok-free.dev\r\nX-Forwarded-Proto: https\r\nX-Hub-Signature: sha1=a605be81631c87fb81c5e6a490b2e4084c8500da\r\nX-Hub-Signature-256: sha256=7280de19754b5dd5bc67bd2e1791a36c2738e59ef99a041343d39aace0366d21\r\n\r\n{\"object\":\"whatsapp_business_account\",\"entry\":[{\"id\":\"2405645116569686\",\"changes\":[{\"value\":{\"messaging_product\":\"whatsapp\",\"metadata\":{\"display_phone_number\":\"15551875095\",\"phone_number_id\":\"1058049924058566\"},\"statuses\":[{\"id\":\"wamid.HBgNNTIxMjIyMzc2MTg1NBUCABEYEjBBNjMwMDRCRjkzMUUxNzRCNgA=\",\"status\":\"delivered\",\"timestamp\":\"1773177255\",\"recipient_id\":\"5212223761854\",\"pricing\":{\"billable\":false,\"pricing_model\":\"PMP\",\"category\":\"utility\",\"type\":\"free_customer_service\"}}]},\"field\":\"messages\"}]}]}"
+  },
+  {
+    "method": "POST",
+    "uri": "/webhook",
+    "status": 200,
+    "body": "POST /webhook HTTP/1.1\r\nHost: lineal-beryl-sugarlike.ngrok-free.dev\r\nUser-Agent: facebookexternalua\r\nContent-Length: 495\r\nAccept: */*\r\nAccept-Encoding: deflate, gzip\r\nContent-Type: application/json\r\nX-Forwarded-For: 2a03:2880:21ff:e::\r\nX-Forwarded-Host: lineal-beryl-sugarlike.ngrok-free.dev\r\nX-Forwarded-Proto: https\r\nX-Hub-Signature: sha1=b215390347cb6fb2a9aaf9d9142ebf5a82514aac\r\nX-Hub-Signature-256: sha256=fda3236d8cd85b7cf122581cb7bfca7e32fa35fbc115f36e16ae0ae4df62ab51\r\n\r\n{\"object\":\"whatsapp_business_account\",\"entry\":[{\"id\":\"2405645116569686\",\"changes\":[{\"value\":{\"messaging_product\":\"whatsapp\",\"metadata\":{\"display_phone_number\":\"15551875095\",\"phone_number_id\":\"1058049924058566\"},\"statuses\":[{\"id\":\"wamid.HBgNNTIxMjIyMzc2MTg1NBUCABEYEjBBNjMwMDRCRjkzMUUxNzRCNgA=\",\"status\":\"sent\",\"timestamp\":\"1773177252\",\"recipient_id\":\"5212223761854\",\"pricing\":{\"billable\":false,\"pricing_model\":\"PMP\",\"category\":\"utility\",\"type\":\"free_customer_service\"}}]},\"field\":\"messages\"}]}]}"
+  }
+]

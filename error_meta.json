@@ -1,0 +1,12 @@
+{
+  "error": {
+    "message": "(#131030) Recipient phone number not in allowed list",
+    "type": "OAuthException",
+    "code": 131030,
+    "error_data": {
+      "messaging_product": "whatsapp",
+      "details": "Número de teléfono del destinatario no incluido en la lista de autorizados: Añade el número de teléfono del destinatario a la lista de destinatarios y vuelve a intentarlo."
+    },
+    "fbtrace_id": "AmqHPHm-D8enSBCJGpwXJE3"
+  }
+}
